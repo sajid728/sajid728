@@ -1,5 +1,19 @@
 # 💫 About Me:
-🔭 I’m currently working on<br><br>AI Bangladesh & HostSite24<br><br>Building AI-powered platforms, tools, and digital solutions<br><br>Web development projects focused on performance and scalability<br><br>🤝 I’m looking to collaborate on<br><br>AI workflows & automation systems<br><br>Custom AI development for real-world business use cases<br><br>AI-integrated web applications and platforms<br><br>🆘 I’m looking for help with<br><br>Advanced WordPress development ideas<br><br>Generative AI development & best practices<br><br>Scaling AI-powered products<br><br>🌱 I’m currently learning<br><br>Backend development<br><br>AI integration with web applications<br><br>APIs, authentication, and system architecture<br><br>💬 Ask me about<br><br>WordPress development (custom themes & plugins)<br><br>AI workflows & automation<br><br>Custom AI solutions for businesses<br><br>Generative AI tools<br><br>Backend development & AI integration<br><br>⚡ Fun fact<br><br>I enjoy turning complex AI concepts into simple, practical solutions<br><br>I believe one smart AI workflow can save hours of manual work<br><br>I love combining AI + Web to build future-ready products
+🔭 <strong>Currently working on</strong><br>
+AI Bangladesh & HostSite24 — building AI-powered web platforms and automation systems.<br><br>
+
+🤝 <strong>Open to collaborate on</strong><br>
+AI workflows, custom AI solutions, and AI-integrated web applications.<br><br>
+
+🧠 <strong>Currently learning</strong><br>
+Backend development, AI integration, APIs & system architecture.<br><br>
+
+💬 <strong>Ask me about</strong><br>
+WordPress (custom themes & plugins), AI automation, generative AI, backend + AI integration.<br><br>
+
+⚡ <strong>Fun fact</strong><br>
+I love turning complex AI ideas into simple, practical products.
+
 
 
 ## 🌐 Socials:
